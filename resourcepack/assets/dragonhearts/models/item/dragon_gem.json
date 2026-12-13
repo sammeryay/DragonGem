@@ -1,0 +1,409 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "layer0": "dragonhearts:item/dragon_gem",
+    "particle": "dragonhearts:item/dragon_gem",
+    "side": "dragonhearts:item/dragon_gem_side"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        7.5
+      ],
+      "to": [
+        16,
+        16,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#layer0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#layer0"
+        }
+      }
+    },
+    {
+      "name": "top",
+      "from": [
+        8.5625,
+        15.695,
+        7.5
+      ],
+      "to": [
+        15.875,
+        15.875,
+        8.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "right",
+      "from": [
+        15.695,
+        8.625,
+        7.5
+      ],
+      "to": [
+        15.875,
+        15.875,
+        8.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "bottom",
+      "from": [
+        1.0,
+        0.0625,
+        7.5
+      ],
+      "to": [
+        7.25,
+        0.2425,
+        8.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "bottom_right_step",
+      "from": [
+        7.07,
+        0.0625,
+        7.5
+      ],
+      "to": [
+        7.25,
+        0.3125,
+        8.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "left",
+      "from": [
+        0.25,
+        1.125,
+        7.5
+      ],
+      "to": [
+        0.43,
+        7.5625,
+        8.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "notch_floor",
+      "from": [
+        0.25,
+        1.125,
+        7.5
+      ],
+      "to": [
+        1.0,
+        1.305,
+        8.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "notch_wall",
+      "from": [
+        1.0,
+        0.0625,
+        7.5
+      ],
+      "to": [
+        1.18,
+        1.125,
+        8.5
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "diag_lower_right",
+      "from": [
+        5.3001,
+        4.5986,
+        7.5
+      ],
+      "to": [
+        17.6977,
+        4.7786,
+        8.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          11.4989,
+          4.6886,
+          8
+        ]
+      },
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "name": "diag_upper_left",
+      "from": [
+        -1.5079,
+        11.5651,
+        7.5
+      ],
+      "to": [
+        10.4477,
+        11.7451,
+        8.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          4.4699,
+          11.6551,
+          8
+        ]
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#side"
+        }
+      }
+    }
+  ],
+  "display": {
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        13,
+        7
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        135,
+        90,
+        -90
+      ],
+      "translation": [
+        0,
+        -1.4,
+        -1.6
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.9
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -20,
+        -20,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.8,
+        4.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        135,
+        90,
+        180
+      ],
+      "translation": [
+        0,
+        -1.4,
+        -1.6
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        210,
+        270,
+        240
+      ],
+      "translation": [
+        2.1,
+        3,
+        1.13
+      ],
+      "scale": [
+        0.2,
+        0.2,
+        0.45
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -30,
+        90,
+        0
+      ],
+      "translation": [
+        2.1,
+        3,
+        1.13
+      ],
+      "scale": [
+        0.2,
+        0.2,
+        0.45
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}
